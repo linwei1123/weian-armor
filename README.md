@@ -347,7 +347,7 @@ weian-armor/
 │   └── public/
 ├── scripts/                  # 运行时准备、patcher、评分器、校验
 ├── tests/                    # 离线 prompt-bank 与 benchmark
-├── docs/赞赏码.png            # 赞赏码（模板图，可替换）
+├── docs/赞赏码.png            # 微信赞赏码
 ├── install.ps1 / install.sh
 ├── uninstall.ps1 / uninstall.sh
 ├── 点我一键注入.bat / 点我一键卸载.bat
@@ -447,12 +447,12 @@ cd pentest-console && node server.js
 ## 赞赏码
 
 <p align="center">
-  <img src="docs/赞赏码.png" width="280" alt="赞赏码" />
+  <img src="docs/赞赏码.png" width="280" alt="未安 · 微信赞赏码" />
 </p>
 
 <p align="center">
-  <sub>赞赏全凭心意，不赞赏也能用；觉得有用的话，点个 ⭐ 同样是支持。</sub><br/>
-  <sub>图片为模板（二维码指向本仓库）：把自己的微信 / 支付宝收款码覆盖 <code>docs/赞赏码.png</code> 即完成替换。</sub>
+  <sub>微信扫一扫，请作者喝杯咖啡 ☕ 赞赏与功能无关，不赞赏也照样能用，不会换来任何特权。</sub><br/>
+  <sub>要是舍不得掏钱，点个 ⭐ 也够我高兴一晚上。</sub>
 </p>
 
 ---
